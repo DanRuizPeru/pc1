@@ -1,0 +1,19 @@
+{
+  "presidents": {
+    "tittle": "President Registry",
+    "name": "Name",
+    "years": "Years of Service",
+    "ordinal": "Ordinal",
+    "vp": "Vicepresidents"
+  },
+
+  "toolbar": {
+    "tittle": "Wikipedia"
+  },
+
+  "footer": {
+    "cpyrght": "Copyright 2026 Wikipedia. All rights reserved",
+    "author": "Developed by u202210764, Daniel Ruiz"
+  }
+
+}
